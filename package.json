@@ -4,7 +4,7 @@
   "description": "Transparent reverse proxy for rgeode-index.ccproject.serv00.net",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
+    "start": "node index.js",
     "dev": "node --watch server.js"
   },
   "engines": {
